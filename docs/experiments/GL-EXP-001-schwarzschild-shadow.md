@@ -23,27 +23,19 @@ Can numerical integration of null geodesics reproduce the analytical critical im
 
 Schwarzschild radius:
 
-```math
-r_s = 2GM/c^2
-```
+$r_s = \\frac{2GM}{c^2}$
 
 Photon-sphere radius:
 
-```math
-r_ph = 3GM/c^2 = 3r_s/2
-```
+$r_{ph} = \\frac{3GM}{c^2} = \\frac{3}{2}r_s$
 
 Critical impact parameter:
 
-```math
-b_c = 3 sqrt(3) GM/c^2 = (3 sqrt(3)/2) r_s
-```
+$b_c = \\frac{3\\sqrt{3}GM}{c^2} = \\frac{3\\sqrt{3}}{2}r_s$
 
 Dimensionless critical impact parameter:
 
-```math
-b_c/r_s = 3 sqrt(3)/2 ≈ 2.598076211
-```
+$\\frac{b_c}{r_s} = \\frac{3\\sqrt{3}}{2} \\approx 2.598076211$
 
 ## Modelling assumptions
 
@@ -58,18 +50,13 @@ b_c/r_s = 3 sqrt(3)/2 ≈ 2.598076211
 
 The dimensionless orbit equation is:
 
-```math
-d²u/dφ² + u = 3u²/2
-```
+$\\frac{d^2u}{d\\phi^2} + u = \\frac{3}{2}u^2$
 
 where `u = r_s/r`.
 
 Writing `v = du/dφ` gives:
 
-```math
-du/dφ = v
-dv/dφ = 3u²/2 - u
-```
+$\\frac{du}{d\\phi}=v, \\qquad \\frac{dv}{d\\phi}=\\frac{3}{2}u^2-u$
 
 The system will be integrated with an adaptive ODE solver. The initial numerical implementation must document its finite starting radius, event conditions, tolerances, and step-size limits.
 
